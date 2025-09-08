@@ -1,9 +1,13 @@
-# PFLIGHTの使い方
+## PFLIGHTについて
 
-- [PFLIGHTについて]()
+- [ライセンスと免責事項](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
 
-- [免責事項・ライセンス](https://github.com/NOKOLat/PFLIGHT/wiki/%E4%BD%BF%E7%94%A8%E3%81%AB%E3%81%82%E3%81%9F%E3%81%A3%E3%81%A6)
+## 飛ばし方について
 
-## 設定の変更方法
+- [プロポの設定について]()
+- [PFLIGHTの飛ばし方](https://github.com/NOKOLat/PFLIGHT/wiki/HowToFlight)
 
-## センサーを変える方法
+## 設定の変更について
+
+- [設定方法](https://github.com/NOKOLat/PFLIGHT/wiki/UserSetting)
+- [IMUの変更方法](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
