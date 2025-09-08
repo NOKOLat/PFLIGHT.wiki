@@ -2,7 +2,27 @@
 
 ここでは、PFLIGHTの飛ばし方や設定の変更方法について説明しています
 
-> [!Note] 
-> Readme.mdに書いてある通り、このプログラムやwikiによるいかなる事故や損失も保証しません
->
-> 完全に自己責任でご利用ください
+
+## PFLIGHTについて
+
+使用にあたって大切なことを書いています
+使用前に一読ください
+
+- [ライセンスと免責事項](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
+
+## 飛ばし方について
+
+飛ばすための手順が書いてあります
+未知の動作を確認した場合、使用を中止してください
+
+- [プロポの設定について]()
+- [PFLIGHTの飛ばし方](https://github.com/NOKOLat/PFLIGHT/wiki/HowToFlight)
+
+## 設定の変更について
+
+PFLIGHTのカスタマイズ方法についてです
+PIDの設定方法のほか、ピンの変更もできます
+
+- [設定方法](https://github.com/NOKOLat/PFLIGHT/wiki/UserSetting)
+- [IMUの変更方法](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
+
