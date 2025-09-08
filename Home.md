@@ -28,4 +28,5 @@ PIDの設定方法のほか、ピンの変更もできます
 
 - [設定方法](https://github.com/NOKOLat/PFLIGHT/wiki/UserSetting)
 - [IMUの変更方法](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
+- [モーター配置の変更](https://github.com/NOKOLat/PFLIGHT/wiki/HowtoChangeMotorMap)
 

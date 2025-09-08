@@ -1,4 +1,4 @@
-- [WikiHomePage](https://github.com/NOKOLat/PFLIGHT/wiki)
+ [WikiHomePage](https://github.com/NOKOLat/PFLIGHT/wiki)
 
 ## PFLIGHTについて
 
@@ -11,5 +11,8 @@
 
 ## 設定の変更について
 
-- [設定方法](https://github.com/NOKOLat/PFLIGHT/wiki/UserSetting)
+- [基本設定方法](https://github.com/NOKOLat/PFLIGHT/wiki/UserSetting)
+
 - [IMUの変更方法](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
+
+- [モーター数の変更]()
