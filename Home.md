@@ -17,7 +17,7 @@
 
 未知の動作を確認した場合、使用を中止してください
 
-- [プロポの設定について](https://github.com/NOKOLat/PFLIGHT/wiki/HowToSetup)
+- [PFLIGHTのセットアップ](https://github.com/NOKOLat/PFLIGHT/wiki/HowToSetup)
 - [PFLIGHTの飛ばし方](https://github.com/NOKOLat/PFLIGHT/wiki/HowToFlight)
 
 ## 設定の変更について

@@ -4,7 +4,7 @@
 
 ## 飛ばし方について
 
-- [プロポの設定について]()
+- [PFLIGHTのセットアップ](https://github.com/NOKOLat/PFLIGHT/wiki/HowToSetup)
 - [PFLIGHTの飛ばし方](https://github.com/NOKOLat/PFLIGHT/wiki/HowToFlight)
 
 ## 設定の変更について
