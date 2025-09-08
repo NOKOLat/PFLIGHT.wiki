@@ -15,4 +15,4 @@
 
 - [IMUの変更方法](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
 
-- [モーター数の変更]()
+- [モーター配置の変更](https://github.com/NOKOLat/PFLIGHT/wiki/HowtoChangeMotorMap)
