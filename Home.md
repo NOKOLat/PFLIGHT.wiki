@@ -6,6 +6,7 @@
 ## PFLIGHTについて
 
 使用にあたって大切なことを書いています
+
 使用前に一読ください
 
 - [ライセンスと免責事項](https://github.com/NOKOLat/PFLIGHT/wiki/HowToChangeIMU)
@@ -13,6 +14,7 @@
 ## 飛ばし方について
 
 飛ばすための手順が書いてあります
+
 未知の動作を確認した場合、使用を中止してください
 
 - [プロポの設定について]()
@@ -21,6 +23,7 @@
 ## 設定の変更について
 
 PFLIGHTのカスタマイズ方法についてです
+
 PIDの設定方法のほか、ピンの変更もできます
 
 - [設定方法](https://github.com/NOKOLat/PFLIGHT/wiki/UserSetting)
